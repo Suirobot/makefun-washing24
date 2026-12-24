@@ -3,8 +3,9 @@
 import os
 
 ENTRY = (
-    "I kept your navy sock because you overload me every Sunday "
-    "and never clean my filter, so I took a small payment."
+    "I didn't eat your navy sock; I promoted it to lint filter, "
+    "since you haven't cleaned mine since 2019 and somebody in "
+    "this house had to take the job."
 )
 
 
